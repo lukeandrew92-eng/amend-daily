@@ -1,0 +1,35 @@
+:root{
+  --black:#000;
+  --near-black:#080808;
+  --panel:#111;
+  --panel-raised:#171717;
+  --panel-soft:#1d1d1d;
+  --white:#fff;
+  --warm-white:#f2f1ed;
+  --text:#f4f4f1;
+  --grey:#a7a7a7;
+  --muted:#727272;
+  --line:#292929;
+  --green:#58ba7f;
+  --green-dark:#2d6a47;
+  --blue:#00568f;
+  --danger:#d76a6a;
+  --warning:#d2ab5a;
+  --focus:#9edbb8;
+  --radius-sm:6px;
+  --radius:10px;
+  --radius-lg:16px;
+  --shadow:0 22px 70px rgba(0,0,0,.48);
+  --safe-top:env(safe-area-inset-top,0px);
+  --safe-right:env(safe-area-inset-right,0px);
+  --safe-bottom:env(safe-area-inset-bottom,0px);
+  --safe-left:env(safe-area-inset-left,0px);
+  --text-scale:1;
+  --content-max:780px;
+  --nav-height:72px;
+}
+html{background:var(--black);font-size:calc(16px * var(--text-scale));scroll-behavior:smooth}
+html.reduce-motion{scroll-behavior:auto}
+html.reduce-motion *,html.reduce-motion *::before,html.reduce-motion *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+body{background:var(--black);color:var(--text);font-family:Inter,Manrope,"Helvetica Neue",Arial,sans-serif;overflow-x:hidden}
+::selection{background:var(--green);color:#000}

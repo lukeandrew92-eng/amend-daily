@@ -1,0 +1,11 @@
+{
+  "name": "amend-daily-flat-upload",
+  "private": true,
+  "version": "1.0.1-flat-upload",
+  "type": "module",
+  "scripts": {
+    "test:engine": "node engine-tests.mjs",
+    "test:static": "python static-audit.py",
+    "test:ui": "python ui-workflow-test.py"
+  }
+}

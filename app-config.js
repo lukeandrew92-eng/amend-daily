@@ -1,0 +1,31 @@
+export const APP_CONFIG = {
+  appName: 'Amend. Daily',
+  shortName: 'Amend Daily',
+  tagline: 'Patterns. Pressure. Leadership. Change.',
+  version: '0.9.0-prototype',
+  contentVersion: '2026.06-prototype-1',
+  assessmentVersion: '1.0-prototype',
+  storageKey: 'amend-daily-state-v1',
+  dbName: 'amend-daily-db',
+  dbStore: 'app-state',
+  dbKey: 'primary',
+  brand: {
+    black: '#000000',
+    nearBlack: '#080808',
+    panel: '#111111',
+    panelRaised: '#171717',
+    white: '#FFFFFF',
+    warmWhite: '#F2F1ED',
+    grey: '#A7A7A7',
+    muted: '#727272',
+    green: '#58BA7F',
+    greenDark: '#2D6A47',
+    blue: '#00568F',
+    danger: '#D76A6A'
+  },
+  recentMessageWindow: 5,
+  recentTaskWindow: 4,
+  defaultReminderTime: '08:00',
+  disclaimer: 'Amend. Daily is a guided reflection and emotional-leadership tool. It does not provide medical diagnosis, therapy or emergency support.',
+  contentNotice: 'Prototype content requires review and approval by Amend Movement before public use.'
+};
